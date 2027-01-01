@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartText AutoClick</string>
+    <string name="accessibility_description">Cho phép SmartText AutoClick tự động nhấn vào các nút hoặc văn bản trên màn hình khớp với từ khóa bạn đã cấu hình, và hiển thị nút dừng khẩn cấp. Ứng dụng chặn tự động nhấn trên các màn hình nhạy cảm (mật khẩu, cài đặt hệ thống, thanh toán).</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- OCR scan frame corners -->
+    <path
+        android:pathData="M32,42 L32,32 L42,32 M66,32 L76,32 L76,42 M76,66 L76,76 L66,76 M42,76 L32,76 L32,66"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- T (Text) glyph -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,46h24v5h-9.5v17h-5v-17H42z" />
+    <!-- Click dot indicator -->
+    <path
+        android:fillColor="#34A853"
+        android:pathData="M67,67m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+</vector>
